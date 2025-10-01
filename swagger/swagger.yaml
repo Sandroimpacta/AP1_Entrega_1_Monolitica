@@ -1,0 +1,31 @@
+# swagger/swagger.yaml (exemplo simplificado)
+
+openapi: 3.0.0
+info:
+  title: API Escola - Flask
+  version: 1.0.0
+  description: API para gerenciamento de Professores, Turmas e Alunos
+
+paths:
+  /api/professores:
+    get:
+      summary: Lista todos os professores
+      responses:
+        '200':
+          description: Lista de professores
+
+    post:
+      summary: Cria um novo professor
+      requestBody:
+        required: true
+      responses:
+        '201':
+          description: Professor criado
+
+  /api/professores/{id}:
+    get:
+      summary: Busca um professor por ID
+    put:
+      summary: Atualiza um professor
+    delete:
+      summary: Remove um professor
